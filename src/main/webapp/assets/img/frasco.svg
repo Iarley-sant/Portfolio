@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480" role="img" aria-label="Frasco de perfume">
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fffaf0" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#f4e7cf" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#e3cfa9" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9b36a"/>
+      <stop offset="1" stop-color="#a8773a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e7cf98"/>
+      <stop offset=".5" stop-color="#b98f4f"/>
+      <stop offset="1" stop-color="#8c6a35"/>
+    </linearGradient>
+    <radialGradient id="halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f3e7d2"/>
+      <stop offset="1" stop-color="#f3e7d2" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="200" cy="250" r="190" fill="url(#halo)"/>
+  <ellipse cx="200" cy="432" rx="118" ry="14" fill="#3b2a20" opacity=".12"/>
+  <!-- cap -->
+  <rect x="164" y="40" width="72" height="62" rx="8" fill="url(#gold)"/>
+  <rect x="164" y="40" width="72" height="62" rx="8" fill="none" stroke="#fff" stroke-opacity=".25"/>
+  <rect x="172" y="48" width="8" height="46" rx="4" fill="#fff" opacity=".28"/>
+  <!-- collar + neck -->
+  <rect x="172" y="102" width="56" height="26" rx="3" fill="url(#gold)"/>
+  <rect x="180" y="128" width="40" height="22" fill="url(#glass)"/>
+  <!-- body -->
+  <rect x="96" y="148" width="208" height="270" rx="26" fill="url(#glass)" stroke="#c7ac78" stroke-width="2"/>
+  <!-- liquid -->
+  <rect x="108" y="212" width="184" height="194" rx="18" fill="url(#liquid)" opacity=".92"/>
+  <path d="M108 226 Q 150 214 200 226 T 292 224 V 212 H108 Z" fill="#f0d79c" opacity=".55"/>
+  <!-- label -->
+  <rect x="140" y="270" width="120" height="96" rx="4" fill="#fffaf0" opacity=".94"/>
+  <rect x="146" y="276" width="108" height="84" rx="2" fill="none" stroke="#b98f4f" stroke-width="1"/>
+  <text x="200" y="312" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="3" fill="#3b2a20">MAISON</text>
+  <line x1="176" y1="322" x2="224" y2="322" stroke="#b98f4f" stroke-width="1"/>
+  <text x="200" y="342" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" letter-spacing="2" fill="#8c6a35">Âmbar</text>
+  <!-- highlights -->
+  <rect x="112" y="164" width="10" height="236" rx="5" fill="#fff" opacity=".45"/>
+  <rect x="280" y="170" width="4" height="220" rx="2" fill="#fff" opacity=".25"/>
+</svg>
